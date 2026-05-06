@@ -15,8 +15,8 @@ export default async function handler(req, res) {
 
     // 3. The Payload - In v2, the key MUST be 'replica_id'
     const payload = {
-      replica_id: "r1aea373d24c",
-      persona_id: "p1f4fd4ca419",
+      replica_id: "r1450a154061",
+      persona_id: "pd217f379be9",
       properties: {
         max_call_duration: 120,
         participant_left_timeout: 60
